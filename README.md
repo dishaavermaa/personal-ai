@@ -107,10 +107,10 @@ v3 (current):   ~90%  - IGNORE tightened, Slack false positive fixed
 ![Dashboard](docs/screenshots/dashboard.png)
 
 ### Email triage eval — 93.3% accuracy
-![Triage eval](docs/screenshots/triage_eval.png)
+![Triage eval](docs/screenshots/eval_triage.png)
 
 ### Autonomy calibration — 90%, 0% false autonomy
-![Autonomy eval](docs/screenshots/autonomy_eval.png)
+![Autonomy eval](docs/screenshots/eval_autonomy.png)
 
 ### Chat interface
 ![Chat](docs/screenshots/chat.png)
