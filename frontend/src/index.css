@@ -1,0 +1,111 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    * {
+        box-sizing: border-box;
+    }
+
+    /* html {
+        font-family: 'Outfit', sans-serif;
+        -webkit-font-smoothing: antialiased;
+        background: #0e0e1c;
+    }
+
+    body {
+        margin: 0;
+        color: #c8c8da;
+    } */
+    html {
+        font-family: 'Outfit', sans-serif;
+        -webkit-font-smoothing: antialiased;
+        background: #f8f7f4;
+    }
+
+    body {
+        margin: 0;
+        color: #22223b;
+    }
+
+    ::selection {
+        background: #e8a820;
+        color: #0e0e1c;
+    }
+
+    ::-webkit-scrollbar {
+        width: 4px;
+    }
+
+    ::-webkit-scrollbar-track {
+        background: transparent;
+    }
+
+    ::-webkit-scrollbar-thumb {
+        background: #333355;
+        border-radius: 4px;
+    }
+}
+
+@layer components {
+
+    .card {
+        @apply bg-white border border-night-100 rounded-2xl;
+    }
+
+    .card-hover {
+        @apply card transition-all duration-200 hover:border-gold-600 hover:-translate-y-0.5 cursor-pointer;
+    }
+
+    .badge {
+        @apply inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-xs font-medium;
+    }
+
+    .badge-urgent {
+        @apply badge bg-rose-900 text-rose-300 border border-rose-800;
+    }
+
+    .badge-waiting {
+        @apply badge bg-night-700 text-gold-400 border border-gold-700;
+    }
+
+    .badge-fyi {
+        @apply badge bg-night-700 text-night-300 border border-night-600;
+    }
+
+    .badge-ignore {
+        @apply badge bg-night-900 text-night-500 border border-night-700;
+    }
+
+    .badge-done {
+        @apply badge bg-night-700 text-sage-400 border border-sage-700;
+    }
+
+    .btn-primary {
+        @apply inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-gold-500 text-night-900 text-sm font-medium transition-all duration-150 hover:bg-gold-400 active:scale-95;
+    }
+
+    .btn-secondary {
+        @apply inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-night-700 border border-night-600 text-night-200 text-sm font-medium transition-all duration-150 hover:bg-night-600 hover:border-night-500 active:scale-95;
+    }
+
+    .btn-ghost {
+        @apply inline-flex items-center gap-2 px-3 py-1.5 rounded-lg text-night-400 text-sm transition-all duration-150 hover:bg-night-700 hover:text-night-200 active:scale-95;
+    }
+
+    .stat-card {
+        @apply card p-5 flex flex-col gap-1.5;
+    }
+
+    .input {
+        @apply w-full px-4 py-2.5 rounded-xl border border-night-200 bg-white text-sm text-night-800 placeholder:text-night-400
+    }
+
+    .sidebar-item {
+        @apply flex items-center gap-3 px-3 py-2.5 rounded-xl text-sm text-night-500
+    }
+
+    .sidebar-item.active {
+        @apply bg-gold-500 text-night-900 font-medium hover:bg-gold-400 hover:text-night-900;
+    }
+}

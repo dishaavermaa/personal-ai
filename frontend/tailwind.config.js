@@ -1,0 +1,75 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+  content: ['./index.html', './src/**/*.{js,ts,jsx,tsx}'],
+  theme: {
+    extend: {
+      fontFamily: {
+        display: ['"Cormorant Garamond"', 'serif'],
+        body: ['"Outfit"', 'sans-serif'],
+        mono: ['"JetBrains Mono"', 'monospace'],
+      },
+      colors: {
+        night: {
+          50:  '#f4f4f8',
+          100: '#e8e8f0',
+          200: '#c8c8da',
+          300: '#9898b8',
+          400: '#6e6e96',
+          500: '#4a4a72',
+          600: '#333355',
+          700: '#22223b',
+          800: '#16162a',
+          900: '#0e0e1c',
+          950: '#07070e',
+        },
+        gold: {
+          50:  '#fffdf0',
+          100: '#fef9d0',
+          200: '#fdf0a0',
+          300: '#fce060',
+          400: '#f9ca38',
+          500: '#e8a820',
+          600: '#c47f0a',
+          700: '#9a5f08',
+          800: '#7a4606',
+          900: '#5c3204',
+        },
+        rose: {
+          50:  '#fff1f3',
+          100: '#ffe0e4',
+          200: '#ffc0c8',
+          300: '#ff8f9e',
+          400: '#ff5a70',
+          500: '#f42b47',
+          600: '#d41232',
+          700: '#b00d2a',
+          800: '#8c0d25',
+          900: '#750f23',
+        },
+        sage: {
+          50:  '#f1f7f4',
+          100: '#dceee5',
+          200: '#b8dccc',
+          300: '#88c2a8',
+          400: '#56a280',
+          500: '#348462',
+          600: '#256b4e',
+          700: '#1e5540',
+          800: '#194434',
+          900: '#15382c',
+        },
+      },
+      animation: {
+        'fade-in': 'fadeIn 0.4s ease-out',
+        'slide-up': 'slideUp 0.3s ease-out',
+        'pulse-dot': 'pulseDot 2s ease-in-out infinite',
+      },
+      keyframes: {
+        fadeIn: { from: { opacity: '0' }, to: { opacity: '1' } },
+        slideUp: { from: { opacity: '0', transform: 'translateY(10px)' }, to: { opacity: '1', transform: 'translateY(0)' } },
+        pulseDot: { '0%, 100%': { opacity: '1' }, '50%': { opacity: '0.3' } },
+      }
+    },
+  },
+  plugins: [],
+}
